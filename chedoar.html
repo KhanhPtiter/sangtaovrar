@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chế độ AR</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #000;
+      color: #fff;
+      padding: 20px;
+      margin: 0;
+      height: 100vh;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 8px;
+    }
+
+    .content {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      max-height: 100%;
+      overflow-y: auto;
+    }
+
+    .method {
+      background: #1a1a1a;
+      border-radius: 10px;
+      padding: 5px;
+      box-shadow: 0 0 10px rgba(255,255,255,0.1);
+    }
+
+    .images-row {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 10px;
+    }
+
+    img {
+      max-width: 180px;
+      height: auto;
+      border: 1px solid #444;
+      border-radius: 8px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 10px 20px;
+      background: #007BFF;
+      color: white;
+      border-radius: 5px;
+      text-decoration: none;
+      margin-top: 10px;
+      text-align: center;
+    }
+
+    .button:hover {
+      background: #0056b3;
+    }
+
+    @media (max-height: 600px) {
+      body {
+        overflow-y: auto;
+        height: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>Chế độ AR</h1>
+  <div class="content">
+    <div class="method">
+      <h2>Cách 1:</h2>
+      <p>Dùng smartphone quét mã QR sau đó quét ảnh Hiro để hiển thị mô hình.</p>
+      <div class="images-row">
+        <img src="AR-1024.png" alt="Mã QR AR">
+        <img src="HIRO.jpg" alt="Ảnh Hiro">
+      </div>
+    </div>
+    <div class="method">
+      <h2>Cách 2:</h2>
+      <p>Lưu ảnh Hiro về máy, sau đó bấm nút dưới đây để bật camera quét ảnh và hiển thị mô hình.</p>
+      <div class="images-row">
+        <img src="HIRO.jpg" alt="Ảnh Hiro">
+      </div>
+      <a href="marker-viewer.html" class="button">Bật Camera để Quét</a>
+    </div>
+  </div>
+</body>
+</html>
